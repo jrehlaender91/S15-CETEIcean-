@@ -1,0 +1,75 @@
+body {
+    font-size: 14pt;
+    margin: 45px;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+    background-color: aliceblue;
+}
+
+tei-l {
+    display: block;
+    margin: 7px 0;
+    text-align: center;
+}
+
+tei-author,
+tei-orig,
+tei-abbr {
+    display: none;
+    visibility: hidden;
+}
+
+tei-title {
+    font-weight: bold;
+    font-size: 36pt;
+    display: block;
+    margin: 40px 0 10px;
+    text-decoration: underline;
+}
+
+tei-name {
+    font-style: italic;
+}
+
+tei-publicationStmt,
+tei-sourceDesc {
+    font-size: 10pt;
+    display: block;
+    max-width: 50%;
+    margin: auto;
+    text-align: center;
+}
+
+tei-sourceDesc {
+    margin: 20px auto;
+    font-style: italic;
+    color: gray;
+}
+
+tei-choice:hover tei-abbr,
+tei-choice:hover tei-orig {
+    color: crimson;
+    display: inline;
+    visibility: visible;
+}
+
+tei-reg,
+tei-expan {
+    text-decoration: underline;
+    text-decoration-color: green;
+    text-decoration-style: solid;
+    cursor: help;
+}
+
+tei-caesura::before {
+    content: "*";
+    color: darkslategray;
+    font-size: 0.8em;
+}
+
+tei-l::before {
+    content: attr(n);
+    margin-right: 10px;
+    color: darkgray;
+    font-size: 0.7em;
+}
